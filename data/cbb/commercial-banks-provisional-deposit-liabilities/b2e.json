@@ -1,17 +1,17 @@
 {
   "source": "Central Bank of Barbados",
   "source_id": "cbb",
-  "source_url": "https://www.centralbank.org.bb/news/statistics-1/commercial-banks-provisional-deposit-liabilities-august-2026",
-  "attachment_url": "https://cdn.centralbank.org.bb/documents/2026-11-03-10-54-17-CommercialBanksPROVISIONALDepositLiabilities2012August2026.xlsx",
+  "source_url": "https://www.centralbank.org.bb/news/commercial-banks-provisional-deposit-liabilities/commercial-banks-provisional-deposit-liabilities-september-2026",
+  "attachment_url": "https://cdn.centralbank.org.bb/documents/2026-11-28-00-38-15-CommercialBanksPROVISIONALDepositLiabilities2012September2026.xlsx",
   "category": "commercial-banks-provisional-deposit-liabilities",
-  "publication_title": "Commercial Banks' Provisional Deposit Liabilities - August 2026",
+  "publication_title": "Commercial Banks' Provisional Deposit Liabilities - September 2026",
   "sheet": "B2E",
   "country": {
     "iso3": "BRB",
     "name": "Barbados"
   },
-  "published_at": "2026-11-03",
-  "retrieved_at": "2026-11-03T15:22:42.409Z",
+  "published_at": "2026-11-28",
+  "retrieved_at": "2026-11-29T11:53:52.188Z",
   "periods": [
     "2012-01",
     "2012-02",
@@ -188,7 +188,8 @@
     "2026-05",
     "2026-06",
     "2026-07",
-    "2026-08"
+    "2026-08",
+    "2026-09"
   ],
   "periods_raw": [
     "January  2012",
@@ -366,7 +367,8 @@
     46143,
     46174,
     46204,
-    46235
+    46235,
+    46266
   ],
   "revised_periods": [],
   "unparsed_labels": [],
@@ -1077,6 +1079,10 @@
         {
           "period": "2026-08",
           "value": 517280.13252999994
+        },
+        {
+          "period": "2026-09",
+          "value": 488796.54473
         }
       ]
     },
@@ -1786,6 +1792,10 @@
         {
           "period": "2026-08",
           "value": 713128.2538900002
+        },
+        {
+          "period": "2026-09",
+          "value": 719136.8841800002
         }
       ]
     },
@@ -2495,6 +2505,10 @@
         {
           "period": "2026-08",
           "value": 10517932.8852632
+        },
+        {
+          "period": "2026-09",
+          "value": 10585946.5064472
         }
       ]
     },
@@ -3204,6 +3218,10 @@
         {
           "period": "2026-08",
           "value": 3392.2938338055005
+        },
+        {
+          "period": "2026-09",
+          "value": 4706.035192517999
         }
       ]
     },
@@ -3913,6 +3931,10 @@
         {
           "period": "2026-08",
           "value": 234018.96642913052
+        },
+        {
+          "period": "2026-09",
+          "value": 255430.8218668619
         }
       ]
     },
@@ -4622,6 +4644,10 @@
         {
           "period": "2026-08",
           "value": 1246481.1313133286
+        },
+        {
+          "period": "2026-09",
+          "value": 1177057.4480990726
         }
       ]
     },
@@ -5331,6 +5357,10 @@
         {
           "period": "2026-08",
           "value": 13232233.663259465
+        },
+        {
+          "period": "2026-09",
+          "value": 13231074.240515653
         }
       ]
     },
@@ -6040,6 +6070,10 @@
         {
           "period": "2026-08",
           "value": 62745.65685
+        },
+        {
+          "period": "2026-09",
+          "value": 66033.2502
         }
       ]
     },
@@ -6749,6 +6783,10 @@
         {
           "period": "2026-08",
           "value": 7042418.0296551995
+        },
+        {
+          "period": "2026-09",
+          "value": 7090575.1551092
         }
       ]
     },
@@ -7458,6 +7496,10 @@
         {
           "period": "2026-08",
           "value": 4305850.382878001
+        },
+        {
+          "period": "2026-09",
+          "value": 4299857.163898
         }
       ]
     },
@@ -8154,7 +8196,7 @@
         },
         {
           "period": "2026-05",
-          "value": 338865.84853799996
+          "value": 338865.848538
         },
         {
           "period": "2026-06",
@@ -8167,6 +8209,10 @@
         {
           "period": "2026-08",
           "value": 337327.2023
+        },
+        {
+          "period": "2026-09",
+          "value": 337414.36615
         }
       ]
     },
@@ -8875,6 +8921,10 @@
         },
         {
           "period": "2026-08",
+          "value": 0
+        },
+        {
+          "period": "2026-09",
           "value": 0
         }
       ]
@@ -9585,6 +9635,10 @@
         {
           "period": "2026-08",
           "value": 1267708.5302677378
+        },
+        {
+          "period": "2026-09",
+          "value": 1218055.1827596328
         }
       ]
     },
@@ -10294,6 +10348,10 @@
         {
           "period": "2026-08",
           "value": 70170.9530690875
+        },
+        {
+          "period": "2026-09",
+          "value": 68659.4208890875
         }
       ]
     },
@@ -11003,6 +11061,10 @@
         {
           "period": "2026-08",
           "value": 146012.9082394392
+        },
+        {
+          "period": "2026-09",
+          "value": 150479.7015097324
         }
       ]
     },
@@ -11712,6 +11774,723 @@
         {
           "period": "2026-08",
           "value": 13232233.663259465
+        },
+        {
+          "period": "2026-09",
+          "value": 13231074.240515651
+        }
+      ]
+    },
+    {
+      "label": "",
+      "observations": [
+        {
+          "period": "2012-01",
+          "value": null
+        },
+        {
+          "period": "2012-02",
+          "value": null
+        },
+        {
+          "period": "2012-03",
+          "value": null
+        },
+        {
+          "period": "2012-04",
+          "value": null
+        },
+        {
+          "period": "2012-05",
+          "value": null
+        },
+        {
+          "period": "2012-06",
+          "value": null
+        },
+        {
+          "period": "2012-07",
+          "value": null
+        },
+        {
+          "period": "2012-08",
+          "value": null
+        },
+        {
+          "period": "2012-09",
+          "value": null
+        },
+        {
+          "period": "2012-10",
+          "value": null
+        },
+        {
+          "period": "2012-11",
+          "value": null
+        },
+        {
+          "period": "2012-12",
+          "value": null
+        },
+        {
+          "period": "2013-01",
+          "value": null
+        },
+        {
+          "period": "2013-02",
+          "value": null
+        },
+        {
+          "period": "2013-03",
+          "value": null
+        },
+        {
+          "period": "2013-04",
+          "value": null
+        },
+        {
+          "period": "2013-05",
+          "value": null
+        },
+        {
+          "period": "2013-06",
+          "value": null
+        },
+        {
+          "period": "2013-07",
+          "value": null
+        },
+        {
+          "period": "2013-08",
+          "value": null
+        },
+        {
+          "period": "2013-09",
+          "value": null
+        },
+        {
+          "period": "2013-10",
+          "value": null
+        },
+        {
+          "period": "2013-11",
+          "value": null
+        },
+        {
+          "period": "2013-12",
+          "value": null
+        },
+        {
+          "period": "2014-01",
+          "value": null
+        },
+        {
+          "period": "2014-02",
+          "value": null
+        },
+        {
+          "period": "2014-03",
+          "value": null
+        },
+        {
+          "period": "2014-04",
+          "value": null
+        },
+        {
+          "period": "2014-05",
+          "value": null
+        },
+        {
+          "period": "2014-06",
+          "value": null
+        },
+        {
+          "period": "2014-07",
+          "value": null
+        },
+        {
+          "period": "2014-08",
+          "value": null
+        },
+        {
+          "period": "2014-09",
+          "value": null
+        },
+        {
+          "period": "2014-10",
+          "value": null
+        },
+        {
+          "period": "2014-11",
+          "value": null
+        },
+        {
+          "period": "2014-12",
+          "value": null
+        },
+        {
+          "period": "2015-01",
+          "value": null
+        },
+        {
+          "period": "2015-02",
+          "value": null
+        },
+        {
+          "period": "2015-03",
+          "value": null
+        },
+        {
+          "period": "2015-04",
+          "value": null
+        },
+        {
+          "period": "2015-05",
+          "value": null
+        },
+        {
+          "period": "2015-06",
+          "value": null
+        },
+        {
+          "period": "2015-07",
+          "value": null
+        },
+        {
+          "period": "2015-08",
+          "value": null
+        },
+        {
+          "period": "2015-09",
+          "value": null
+        },
+        {
+          "period": "2015-10",
+          "value": null
+        },
+        {
+          "period": "2015-11",
+          "value": null
+        },
+        {
+          "period": "2015-12",
+          "value": null
+        },
+        {
+          "period": "2016-01",
+          "value": null
+        },
+        {
+          "period": "2016-02",
+          "value": null
+        },
+        {
+          "period": "2016-03",
+          "value": null
+        },
+        {
+          "period": "2016-04",
+          "value": null
+        },
+        {
+          "period": "2016-05",
+          "value": null
+        },
+        {
+          "period": "2016-06",
+          "value": null
+        },
+        {
+          "period": "2016-07",
+          "value": null
+        },
+        {
+          "period": "2016-08",
+          "value": null
+        },
+        {
+          "period": "2016-09",
+          "value": null
+        },
+        {
+          "period": "2016-10",
+          "value": null
+        },
+        {
+          "period": "2016-11",
+          "value": null
+        },
+        {
+          "period": "2016-12",
+          "value": null
+        },
+        {
+          "period": "2017-01",
+          "value": null
+        },
+        {
+          "period": "2017-02",
+          "value": null
+        },
+        {
+          "period": "2017-03",
+          "value": null
+        },
+        {
+          "period": "2017-04",
+          "value": null
+        },
+        {
+          "period": "2017-05",
+          "value": null
+        },
+        {
+          "period": "2017-06",
+          "value": null
+        },
+        {
+          "period": "2017-07",
+          "value": null
+        },
+        {
+          "period": "2017-08",
+          "value": null
+        },
+        {
+          "period": "2017-09",
+          "value": null
+        },
+        {
+          "period": "2017-10",
+          "value": null
+        },
+        {
+          "period": "2017-11",
+          "value": null
+        },
+        {
+          "period": "2017-12",
+          "value": null
+        },
+        {
+          "period": "2018-01",
+          "value": null
+        },
+        {
+          "period": "2018-02",
+          "value": null
+        },
+        {
+          "period": "2018-03",
+          "value": null
+        },
+        {
+          "period": "2018-04",
+          "value": null
+        },
+        {
+          "period": "2018-05",
+          "value": null
+        },
+        {
+          "period": "2018-06",
+          "value": null
+        },
+        {
+          "period": "2018-07",
+          "value": null
+        },
+        {
+          "period": "2018-08",
+          "value": null
+        },
+        {
+          "period": "2018-09",
+          "value": null
+        },
+        {
+          "period": "2018-10",
+          "value": null
+        },
+        {
+          "period": "2018-11",
+          "value": null
+        },
+        {
+          "period": "2018-12",
+          "value": null
+        },
+        {
+          "period": "2019-01",
+          "value": null
+        },
+        {
+          "period": "2019-02",
+          "value": null
+        },
+        {
+          "period": "2019-03",
+          "value": null
+        },
+        {
+          "period": "2019-04",
+          "value": null
+        },
+        {
+          "period": "2019-05",
+          "value": null
+        },
+        {
+          "period": "2019-06",
+          "value": null
+        },
+        {
+          "period": "2019-07",
+          "value": null
+        },
+        {
+          "period": "2019-08",
+          "value": null
+        },
+        {
+          "period": "2019-09",
+          "value": null
+        },
+        {
+          "period": "2019-10",
+          "value": null
+        },
+        {
+          "period": "2019-11",
+          "value": null
+        },
+        {
+          "period": "2019-12",
+          "value": null
+        },
+        {
+          "period": "2020-01",
+          "value": 0
+        },
+        {
+          "period": "2020-02",
+          "value": null
+        },
+        {
+          "period": "2020-03",
+          "value": null
+        },
+        {
+          "period": "2020-04",
+          "value": null
+        },
+        {
+          "period": "2020-05",
+          "value": null
+        },
+        {
+          "period": "2020-06",
+          "value": null
+        },
+        {
+          "period": "2020-07",
+          "value": null
+        },
+        {
+          "period": "2020-08",
+          "value": null
+        },
+        {
+          "period": "2020-09",
+          "value": null
+        },
+        {
+          "period": "2020-10",
+          "value": null
+        },
+        {
+          "period": "2020-11",
+          "value": null
+        },
+        {
+          "period": "2020-12",
+          "value": null
+        },
+        {
+          "period": "2021-01",
+          "value": null
+        },
+        {
+          "period": "2021-02",
+          "value": null
+        },
+        {
+          "period": "2021-03",
+          "value": null
+        },
+        {
+          "period": "2021-04",
+          "value": null
+        },
+        {
+          "period": "2021-05",
+          "value": null
+        },
+        {
+          "period": "2021-06",
+          "value": null
+        },
+        {
+          "period": "2021-07",
+          "value": null
+        },
+        {
+          "period": "2021-08",
+          "value": null
+        },
+        {
+          "period": "2021-09",
+          "value": null
+        },
+        {
+          "period": "2021-10",
+          "value": null
+        },
+        {
+          "period": "2021-11",
+          "value": null
+        },
+        {
+          "period": "2021-12",
+          "value": null
+        },
+        {
+          "period": "2022-01",
+          "value": null
+        },
+        {
+          "period": "2022-02",
+          "value": null
+        },
+        {
+          "period": "2022-03",
+          "value": null
+        },
+        {
+          "period": "2022-04",
+          "value": null
+        },
+        {
+          "period": "2022-05",
+          "value": null
+        },
+        {
+          "period": "2022-06",
+          "value": null
+        },
+        {
+          "period": "2022-07",
+          "value": null
+        },
+        {
+          "period": "2022-08",
+          "value": null
+        },
+        {
+          "period": "2022-09",
+          "value": null
+        },
+        {
+          "period": "2022-10",
+          "value": null
+        },
+        {
+          "period": "2022-11",
+          "value": null
+        },
+        {
+          "period": "2022-12",
+          "value": null
+        },
+        {
+          "period": "2023-01",
+          "value": null
+        },
+        {
+          "period": "2023-02",
+          "value": null
+        },
+        {
+          "period": "2023-03",
+          "value": null
+        },
+        {
+          "period": "2023-04",
+          "value": null
+        },
+        {
+          "period": "2023-05",
+          "value": null
+        },
+        {
+          "period": "2023-06",
+          "value": null
+        },
+        {
+          "period": "2023-07",
+          "value": null
+        },
+        {
+          "period": "2023-08",
+          "value": null
+        },
+        {
+          "period": "2023-09",
+          "value": null
+        },
+        {
+          "period": "2023-10",
+          "value": null
+        },
+        {
+          "period": "2023-11",
+          "value": null
+        },
+        {
+          "period": "2023-12",
+          "value": null
+        },
+        {
+          "period": "2024-01",
+          "value": null
+        },
+        {
+          "period": "2024-02",
+          "value": null
+        },
+        {
+          "period": "2024-03",
+          "value": null
+        },
+        {
+          "period": "2024-04",
+          "value": null
+        },
+        {
+          "period": "2024-05",
+          "value": null
+        },
+        {
+          "period": "2024-06",
+          "value": null
+        },
+        {
+          "period": "2024-07",
+          "value": null
+        },
+        {
+          "period": "2024-08",
+          "value": null
+        },
+        {
+          "period": "2024-09",
+          "value": null
+        },
+        {
+          "period": "2024-10",
+          "value": null
+        },
+        {
+          "period": "2024-11",
+          "value": null
+        },
+        {
+          "period": "2024-12",
+          "value": null
+        },
+        {
+          "period": "2025-01",
+          "value": null
+        },
+        {
+          "period": "2025-02",
+          "value": null
+        },
+        {
+          "period": "2025-03",
+          "value": null
+        },
+        {
+          "period": "2025-04",
+          "value": null
+        },
+        {
+          "period": "2025-05",
+          "value": null
+        },
+        {
+          "period": "2025-06",
+          "value": null
+        },
+        {
+          "period": "2025-07",
+          "value": null
+        },
+        {
+          "period": "2025-08",
+          "value": null
+        },
+        {
+          "period": "2025-09",
+          "value": null
+        },
+        {
+          "period": "2025-10",
+          "value": null
+        },
+        {
+          "period": "2025-11",
+          "value": null
+        },
+        {
+          "period": "2025-12",
+          "value": null
+        },
+        {
+          "period": "2026-01",
+          "value": null
+        },
+        {
+          "period": "2026-02",
+          "value": null
+        },
+        {
+          "period": "2026-03",
+          "value": null
+        },
+        {
+          "period": "2026-04",
+          "value": null
+        },
+        {
+          "period": "2026-05",
+          "value": null
+        },
+        {
+          "period": "2026-06",
+          "value": null
+        },
+        {
+          "period": "2026-07",
+          "value": null
+        },
+        {
+          "period": "2026-08",
+          "value": null
+        },
+        {
+          "period": "2026-09",
+          "value": null
         }
       ]
     }

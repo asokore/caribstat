@@ -9,7 +9,7 @@
     "name": "Dominica"
   },
   "frequency": "q",
-  "retrieved_at": "2026-09-30T13:38:56.463Z",
+  "retrieved_at": "2026-11-29T11:46:48.096Z",
   "periods": [
     "2020-Q1",
     "2020-Q2",
@@ -173,15 +173,15 @@
         },
         {
           "period": "2026-Q1",
-          "value": 1799.97
+          "value": 1780.73
         },
         {
           "period": "2026-Q2",
-          "value": null
+          "value": 1767.17
         },
         {
           "period": "2026-Q3",
-          "value": null
+          "value": 1776.63
         },
         {
           "period": "2026-Q4",
@@ -291,15 +291,15 @@
         },
         {
           "period": "2026-Q1",
-          "value": 582.84
+          "value": 577.25
         },
         {
           "period": "2026-Q2",
-          "value": null
+          "value": 562.65
         },
         {
           "period": "2026-Q3",
-          "value": null
+          "value": 566.38
         },
         {
           "period": "2026-Q4",
@@ -409,15 +409,15 @@
         },
         {
           "period": "2026-Q1",
-          "value": 1217.14
+          "value": 1203.47
         },
         {
           "period": "2026-Q2",
-          "value": null
+          "value": 1204.52
         },
         {
           "period": "2026-Q3",
-          "value": null
+          "value": 1210.24
         },
         {
           "period": "2026-Q4",
@@ -531,11 +531,11 @@
         },
         {
           "period": "2026-Q2",
-          "value": null
+          "value": 127.99
         },
         {
           "period": "2026-Q3",
-          "value": null
+          "value": 124.44
         },
         {
           "period": "2026-Q4",
@@ -649,11 +649,11 @@
         },
         {
           "period": "2026-Q2",
-          "value": null
+          "value": 59.88
         },
         {
           "period": "2026-Q3",
-          "value": null
+          "value": 59.02
         },
         {
           "period": "2026-Q4",
@@ -767,11 +767,11 @@
         },
         {
           "period": "2026-Q2",
-          "value": null
+          "value": 68.11
         },
         {
           "period": "2026-Q3",
-          "value": null
+          "value": 65.42
         },
         {
           "period": "2026-Q4",
@@ -881,15 +881,15 @@
         },
         {
           "period": "2026-Q1",
-          "value": 1929.48
+          "value": 1910.23
         },
         {
           "period": "2026-Q2",
-          "value": null
+          "value": 1895.16
         },
         {
           "period": "2026-Q3",
-          "value": null
+          "value": 1901.07
         },
         {
           "period": "2026-Q4",
@@ -999,15 +999,15 @@
         },
         {
           "period": "2026-Q1",
-          "value": 643.57
+          "value": 637.98
         },
         {
           "period": "2026-Q2",
-          "value": null
+          "value": 622.54
         },
         {
           "period": "2026-Q3",
-          "value": null
+          "value": 625.41
         },
         {
           "period": "2026-Q4",
@@ -1117,15 +1117,15 @@
         },
         {
           "period": "2026-Q1",
-          "value": 1285.91
+          "value": 1272.25
         },
         {
           "period": "2026-Q2",
-          "value": null
+          "value": 1272.62
         },
         {
           "period": "2026-Q3",
-          "value": null
+          "value": 1275.66
         },
         {
           "period": "2026-Q4",

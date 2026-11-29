@@ -9,7 +9,7 @@
     "name": "Montserrat"
   },
   "frequency": "q",
-  "retrieved_at": "2026-09-30T13:38:56.463Z",
+  "retrieved_at": "2026-11-29T11:46:48.096Z",
   "periods": [
     "2020-Q1",
     "2020-Q2",
@@ -177,11 +177,11 @@
         },
         {
           "period": "2026-Q2",
-          "value": null
+          "value": 4.58
         },
         {
           "period": "2026-Q3",
-          "value": null
+          "value": 4.47
         },
         {
           "period": "2026-Q4",
@@ -295,11 +295,11 @@
         },
         {
           "period": "2026-Q2",
-          "value": null
+          "value": 0
         },
         {
           "period": "2026-Q3",
-          "value": null
+          "value": 0
         },
         {
           "period": "2026-Q4",
@@ -413,11 +413,11 @@
         },
         {
           "period": "2026-Q2",
-          "value": null
+          "value": 4.58
         },
         {
           "period": "2026-Q3",
-          "value": null
+          "value": 4.47
         },
         {
           "period": "2026-Q4",
@@ -531,11 +531,11 @@
         },
         {
           "period": "2026-Q2",
-          "value": null
+          "value": 1.09
         },
         {
           "period": "2026-Q3",
-          "value": null
+          "value": 1.05
         },
         {
           "period": "2026-Q4",
@@ -649,11 +649,11 @@
         },
         {
           "period": "2026-Q2",
-          "value": null
+          "value": 0
         },
         {
           "period": "2026-Q3",
-          "value": null
+          "value": 0
         },
         {
           "period": "2026-Q4",
@@ -767,11 +767,11 @@
         },
         {
           "period": "2026-Q2",
-          "value": null
+          "value": 1.09
         },
         {
           "period": "2026-Q3",
-          "value": null
+          "value": 1.05
         },
         {
           "period": "2026-Q4",
@@ -885,11 +885,11 @@
         },
         {
           "period": "2026-Q2",
-          "value": null
+          "value": 5.67
         },
         {
           "period": "2026-Q3",
-          "value": null
+          "value": 5.52
         },
         {
           "period": "2026-Q4",
@@ -1003,11 +1003,11 @@
         },
         {
           "period": "2026-Q2",
-          "value": null
+          "value": 0
         },
         {
           "period": "2026-Q3",
-          "value": null
+          "value": 0
         },
         {
           "period": "2026-Q4",
@@ -1121,11 +1121,11 @@
         },
         {
           "period": "2026-Q2",
-          "value": null
+          "value": 5.67
         },
         {
           "period": "2026-Q3",
-          "value": null
+          "value": 5.52
         },
         {
           "period": "2026-Q4",

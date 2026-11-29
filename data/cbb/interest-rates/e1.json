@@ -1,17 +1,17 @@
 {
   "source": "Central Bank of Barbados",
   "source_id": "cbb",
-  "source_url": "https://www.centralbank.org.bb/news/interest-rates-policies/selected-interest-rates-comparative-treasury-bill-rates-and-bank-rates-august-2026",
-  "attachment_url": "https://cdn.centralbank.org.bb/documents/2026-11-06-08-23-18-E1E2InterestRatesAugust2026.xlsx",
+  "source_url": "https://www.centralbank.org.bb/news/interest-rates/selected-interest-rates-comparative-treasury-bill-rates-and-bank-rates-september-2026",
+  "attachment_url": "https://cdn.centralbank.org.bb/documents/2026-11-28-00-46-18-E1E2InterestRatesSeptember2026.xlsx",
   "category": "interest-rates",
-  "publication_title": "Selected Interest Rates, Comparative Treasury Bill Rates and Bank Rates August 2026",
+  "publication_title": "Selected Interest Rates, Comparative Treasury Bill Rates and Bank Rates September 2026",
   "sheet": "E1",
   "country": {
     "iso3": "BRB",
     "name": "Barbados"
   },
-  "published_at": "2026-11-06",
-  "retrieved_at": "2026-11-08T11:47:48.048Z",
+  "published_at": "2026-11-28",
+  "retrieved_at": "2026-11-29T11:53:57.664Z",
   "periods": [
     "1991-01",
     "1991-02",
@@ -440,7 +440,8 @@
     "2026-05",
     "2026-06",
     "2026-07",
-    "2026-08"
+    "2026-08",
+    "2026-09"
   ],
   "periods_raw": [
     33269,
@@ -870,7 +871,8 @@
     46143,
     46174,
     46204,
-    46235
+    46235,
+    46266
   ],
   "revised_periods": [],
   "unparsed_labels": [],
@@ -2589,6 +2591,10 @@
         {
           "period": "2026-08",
           "value": 0
+        },
+        {
+          "period": "2026-09",
+          "value": 0
         }
       ]
     },
@@ -4305,6 +4311,10 @@
         },
         {
           "period": "2026-08",
+          "value": 1.75
+        },
+        {
+          "period": "2026-09",
           "value": 1.75
         }
       ]
@@ -6023,6 +6033,10 @@
         {
           "period": "2026-08",
           "value": 0
+        },
+        {
+          "period": "2026-09",
+          "value": 0
         }
       ]
     },
@@ -7739,6 +7753,10 @@
         },
         {
           "period": "2026-08",
+          "value": 3
+        },
+        {
+          "period": "2026-09",
           "value": 3
         }
       ]
@@ -9457,6 +9475,10 @@
         {
           "period": "2026-08",
           "value": 0
+        },
+        {
+          "period": "2026-09",
+          "value": 0
         }
       ]
     },
@@ -11174,6 +11196,10 @@
         {
           "period": "2026-08",
           "value": 3
+        },
+        {
+          "period": "2026-09",
+          "value": 3
         }
       ]
     },
@@ -12890,6 +12916,10 @@
         },
         {
           "period": "2026-08",
+          "value": 0
+        },
+        {
+          "period": "2026-09",
           "value": 0
         }
       ]
@@ -14608,6 +14638,10 @@
         {
           "period": "2026-08",
           "value": 3
+        },
+        {
+          "period": "2026-09",
+          "value": 3
         }
       ]
     },
@@ -16324,6 +16358,10 @@
         },
         {
           "period": "2026-08",
+          "value": 0.17078785068670535
+        },
+        {
+          "period": "2026-09",
           "value": 0.17078785068670535
         }
       ]
@@ -18042,6 +18080,10 @@
         {
           "period": "2026-08",
           "value": 4
+        },
+        {
+          "period": "2026-09",
+          "value": 4
         }
       ]
     },
@@ -19758,6 +19800,10 @@
         },
         {
           "period": "2026-08",
+          "value": 8.05
+        },
+        {
+          "period": "2026-09",
           "value": 8.05
         }
       ]
@@ -21476,6 +21522,10 @@
         {
           "period": "2026-08",
           "value": 4.216759326298588
+        },
+        {
+          "period": "2026-09",
+          "value": 4.217458783604474
         }
       ]
     },
@@ -23193,6 +23243,10 @@
         {
           "period": "2026-08",
           "value": 5.22251824639586
+        },
+        {
+          "period": "2026-09",
+          "value": 5.244206991446904
         }
       ]
     },
@@ -24910,6 +24964,10 @@
         {
           "period": "2026-08",
           "value": 4.412888914150895
+        },
+        {
+          "period": "2026-09",
+          "value": 4.476644299517442
         }
       ]
     }

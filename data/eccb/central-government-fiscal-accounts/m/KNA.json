@@ -9,7 +9,7 @@
     "name": "Saint Christopher (St Kitts) and Nevis"
   },
   "frequency": "m",
-  "retrieved_at": "2026-09-30T13:40:18.544Z",
+  "retrieved_at": "2026-11-29T11:49:43.585Z",
   "periods": [
     "2023-01",
     "2023-02",
@@ -285,15 +285,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 77.02
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 74.21
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 74.7
         },
         {
           "period": "2026-10",
@@ -483,15 +483,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 65.24
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 68.83
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 72.34
         },
         {
           "period": "2026-10",
@@ -681,15 +681,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 44.5
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 45.36
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 52.84
         },
         {
           "period": "2026-10",
@@ -879,15 +879,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 13.9
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 10.31
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 17.17
         },
         {
           "period": "2026-10",
@@ -1077,15 +1077,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 7.71
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 2.07
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 9.57
         },
         {
           "period": "2026-10",
@@ -1473,15 +1473,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 0.09
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 1.81
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 2.04
         },
         {
           "period": "2026-10",
@@ -1671,15 +1671,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 2.68
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 2.31
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 1.01
         },
         {
           "period": "2026-10",
@@ -1869,15 +1869,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 14.19
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 23.43
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 22.24
         },
         {
           "period": "2026-10",
@@ -2067,15 +2067,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 10.58
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 16.49
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 14.18
         },
         {
           "period": "2026-10",
@@ -2265,15 +2265,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 1.04
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 1.12
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 0.91
         },
         {
           "period": "2026-10",
@@ -2463,15 +2463,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 1.36
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 3.85
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 3.11
         },
         {
           "period": "2026-10",
@@ -2661,15 +2661,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 0.06
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 0.05
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 0.06
         },
         {
           "period": "2026-10",
@@ -2859,15 +2859,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 0.23
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 0.49
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 0.46
         },
         {
           "period": "2026-10",
@@ -3057,15 +3057,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 13.74
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 9.31
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 12.43
         },
         {
           "period": "2026-10",
@@ -3255,15 +3255,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 8.01
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 4.96
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 5.89
         },
         {
           "period": "2026-10",
@@ -3453,15 +3453,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 4.86
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 3.75
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 4.55
         },
         {
           "period": "2026-10",
@@ -3651,15 +3651,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 0
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 0.02
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 0.01
         },
         {
           "period": "2026-10",
@@ -3837,27 +3837,27 @@
         },
         {
           "period": "2026-04",
-          "value": null
+          "value": 0.24
         },
         {
           "period": "2026-05",
-          "value": null
+          "value": 0.81
         },
         {
           "period": "2026-06",
-          "value": null
+          "value": 0.81
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 0.52
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 0.39
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 0.66
         },
         {
           "period": "2026-10",
@@ -4245,15 +4245,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 20.74
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 23.47
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 19.49
         },
         {
           "period": "2026-10",
@@ -4443,15 +4443,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 11.09
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 12.4
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 11.86
         },
         {
           "period": "2026-10",
@@ -4641,15 +4641,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 90.68
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 74.83
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 78.77
         },
         {
           "period": "2026-10",
@@ -4839,15 +4839,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 34.02
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 34.87
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 34.36
         },
         {
           "period": "2026-10",
@@ -5037,15 +5037,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 25.21
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 11.24
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 14.86
         },
         {
           "period": "2026-10",
@@ -5227,7 +5227,7 @@
         },
         {
           "period": "2026-05",
-          "value": 7.58
+          "value": 7.59
         },
         {
           "period": "2026-06",
@@ -5235,15 +5235,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 4.1
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 4.51
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 6.72
         },
         {
           "period": "2026-10",
@@ -5433,15 +5433,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 2.98
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 4.29
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 3.03
         },
         {
           "period": "2026-10",
@@ -5631,15 +5631,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 1.13
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 0.22
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 3.69
         },
         {
           "period": "2026-10",
@@ -5829,15 +5829,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 27.35
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 24.2
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 22.83
         },
         {
           "period": "2026-10",
@@ -6027,15 +6027,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 6.54
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 8.03
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 7.46
         },
         {
           "period": "2026-10",
@@ -6225,15 +6225,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 17.51
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 11.85
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 11.6
         },
         {
           "period": "2026-10",
@@ -6415,23 +6415,23 @@
         },
         {
           "period": "2026-05",
-          "value": -13.74
+          "value": -13.75
         },
         {
           "period": "2026-06",
-          "value": 4.25
+          "value": 4.24
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": -25.45
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": -6
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": -6.44
         },
         {
           "period": "2026-10",
@@ -6613,7 +6613,7 @@
         },
         {
           "period": "2026-05",
-          "value": -11.73
+          "value": -11.74
         },
         {
           "period": "2026-06",
@@ -6621,15 +6621,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": -22.67
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": -3.09
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": -4.93
         },
         {
           "period": "2026-10",
@@ -6819,15 +6819,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 0.76
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 0.84
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 0.64
         },
         {
           "period": "2026-10",
@@ -7017,15 +7017,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 11.02
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 4.53
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 1.72
         },
         {
           "period": "2026-10",
@@ -7215,15 +7215,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 8.25
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 1.62
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 0.22
         },
         {
           "period": "2026-10",
@@ -7405,7 +7405,7 @@
         },
         {
           "period": "2026-05",
-          "value": 8.62
+          "value": 8.63
         },
         {
           "period": "2026-06",
@@ -7413,15 +7413,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 12.83
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 21.52
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 22.36
         },
         {
           "period": "2026-10",
@@ -7603,7 +7603,7 @@
         },
         {
           "period": "2026-05",
-          "value": 8.6
+          "value": 8.61
         },
         {
           "period": "2026-06",
@@ -7611,15 +7611,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 12.83
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 21.49
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 22.34
         },
         {
           "period": "2026-10",
@@ -7801,7 +7801,7 @@
         },
         {
           "period": "2026-05",
-          "value": -14.17
+          "value": -14.18
         },
         {
           "period": "2026-06",
@@ -7809,15 +7809,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": -33.41
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": -22.13
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": -21.43
         },
         {
           "period": "2026-10",
@@ -7999,7 +7999,7 @@
         },
         {
           "period": "2026-05",
-          "value": -10.44
+          "value": -10.45
         },
         {
           "period": "2026-06",
@@ -8007,15 +8007,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": -22.39
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": -17.6
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": -19.7
         },
         {
           "period": "2026-10",
@@ -8197,23 +8197,23 @@
         },
         {
           "period": "2026-05",
-          "value": -21.76
+          "value": -21.77
         },
         {
           "period": "2026-06",
-          "value": -7.49
+          "value": -7.5
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": -37.51
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": -26.65
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": -28.14
         },
         {
           "period": "2026-10",
@@ -8395,23 +8395,23 @@
         },
         {
           "period": "2026-05",
-          "value": -18.02
+          "value": -18.04
         },
         {
           "period": "2026-06",
-          "value": -0.17
+          "value": -0.18
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": -26.49
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": -22.11
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": -26.42
         },
         {
           "period": "2026-10",
@@ -8593,23 +8593,23 @@
         },
         {
           "period": "2026-05",
-          "value": 18.02
+          "value": 18.04
         },
         {
           "period": "2026-06",
-          "value": 0.17
+          "value": 0.18
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 26.49
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 22.11
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 26.42
         },
         {
           "period": "2026-10",
@@ -8775,7 +8775,7 @@
         },
         {
           "period": "2026-01",
-          "value": -82.33
+          "value": -82.06
         },
         {
           "period": "2026-02",
@@ -8787,27 +8787,27 @@
         },
         {
           "period": "2026-04",
-          "value": null
+          "value": 20.42
         },
         {
           "period": "2026-05",
-          "value": null
+          "value": 18.65
         },
         {
           "period": "2026-06",
-          "value": null
+          "value": 1.41
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 31.46
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 22.67
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 22.89
         },
         {
           "period": "2026-10",
@@ -8985,27 +8985,27 @@
         },
         {
           "period": "2026-04",
-          "value": -0.34
+          "value": -20.26
         },
         {
           "period": "2026-05",
-          "value": 0.84
+          "value": 12.31
         },
         {
           "period": "2026-06",
-          "value": 0.07
+          "value": 6.35
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": -4.56
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 6.42
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 0.25
         },
         {
           "period": "2026-10",
@@ -9195,15 +9195,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 70.28
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 16.03
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 0.81
         },
         {
           "period": "2026-10",
@@ -9369,7 +9369,7 @@
         },
         {
           "period": "2026-01",
-          "value": -12.05
+          "value": -11.78
         },
         {
           "period": "2026-02",
@@ -9381,27 +9381,27 @@
         },
         {
           "period": "2026-04",
-          "value": null
+          "value": 18.04
         },
         {
           "period": "2026-05",
-          "value": null
+          "value": 4.38
         },
         {
           "period": "2026-06",
-          "value": null
+          "value": 1.43
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": -34.26
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 0.23
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 21.83
         },
         {
           "period": "2026-10",
@@ -9567,7 +9567,7 @@
         },
         {
           "period": "2026-01",
-          "value": 92.32
+          "value": 92.05
         },
         {
           "period": "2026-02",
@@ -9579,27 +9579,27 @@
         },
         {
           "period": "2026-04",
-          "value": null
+          "value": -4.15
         },
         {
           "period": "2026-05",
-          "value": null
+          "value": -0.62
         },
         {
           "period": "2026-06",
-          "value": null
+          "value": -1.23
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": -4.97
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": -0.56
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 3.53
         },
         {
           "period": "2026-10",
@@ -9765,7 +9765,7 @@
         },
         {
           "period": "2026-01",
-          "value": 92.32
+          "value": 92.05
         },
         {
           "period": "2026-02",
@@ -9777,27 +9777,27 @@
         },
         {
           "period": "2026-04",
-          "value": null
+          "value": -4.15
         },
         {
           "period": "2026-05",
-          "value": null
+          "value": -0.62
         },
         {
           "period": "2026-06",
-          "value": null
+          "value": -1.23
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": -4.97
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": -0.56
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 3.53
         },
         {
           "period": "2026-10",
@@ -9963,7 +9963,7 @@
         },
         {
           "period": "2026-01",
-          "value": 97.29
+          "value": 97.02
         },
         {
           "period": "2026-02",
@@ -9975,27 +9975,27 @@
         },
         {
           "period": "2026-04",
-          "value": null
+          "value": 0.19
         },
         {
           "period": "2026-05",
-          "value": null
+          "value": 0
         },
         {
           "period": "2026-06",
-          "value": null
+          "value": 0
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 0
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 0
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 4.18
         },
         {
           "period": "2026-10",
@@ -10185,15 +10185,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 4.97
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 0.56
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 0.65
         },
         {
           "period": "2026-10",
@@ -10383,15 +10383,15 @@
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 0
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 0
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 0
         },
         {
           "period": "2026-10",
@@ -10569,27 +10569,27 @@
         },
         {
           "period": "2026-04",
-          "value": null
+          "value": 0
         },
         {
           "period": "2026-05",
-          "value": null
+          "value": 0
         },
         {
           "period": "2026-06",
-          "value": null
+          "value": 0
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 0
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 0
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 0
         },
         {
           "period": "2026-10",
@@ -10767,27 +10767,27 @@
         },
         {
           "period": "2026-04",
-          "value": null
+          "value": 0
         },
         {
           "period": "2026-05",
-          "value": null
+          "value": 0
         },
         {
           "period": "2026-06",
-          "value": null
+          "value": 0
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 0
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 0
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 0
         },
         {
           "period": "2026-10",
@@ -10965,27 +10965,27 @@
         },
         {
           "period": "2026-04",
-          "value": null
+          "value": 0
         },
         {
           "period": "2026-05",
-          "value": null
+          "value": 0
         },
         {
           "period": "2026-06",
-          "value": null
+          "value": 0
         },
         {
           "period": "2026-07",
-          "value": null
+          "value": 0
         },
         {
           "period": "2026-08",
-          "value": null
+          "value": 0
         },
         {
           "period": "2026-09",
-          "value": null
+          "value": 0
         },
         {
           "period": "2026-10",
