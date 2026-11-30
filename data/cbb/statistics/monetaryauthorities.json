@@ -1,17 +1,17 @@
 {
   "source": "Central Bank of Barbados",
   "source_id": "cbb",
-  "source_url": "https://www.centralbank.org.bb/news/statistics-1/selected-indicators-of-depository-corporations-august-2026",
-  "attachment_url": "https://cdn.centralbank.org.bb/documents/2026-10-27-14-06-36-C2C4DCSystemAugust2026.xlsx",
+  "source_url": "https://www.centralbank.org.bb/news/selected-indicators-of-depository-corporations/selected-indicators-of-depository-corporations-september-2026",
+  "attachment_url": "https://cdn.centralbank.org.bb/documents/2026-11-29-16-58-47-C2C4DCSystemSeptember2026.xlsx",
   "category": "statistics",
-  "publication_title": "Selected Indicators of Depository Corporations August 2026",
+  "publication_title": "Selected Indicators of Depository Corporations September 2026",
   "sheet": "MonetaryAuthorities",
   "country": {
     "iso3": "BRB",
     "name": "Barbados"
   },
-  "published_at": "2026-10-27",
-  "retrieved_at": "2026-11-03T13:42:18.677Z",
+  "published_at": "2026-11-29",
+  "retrieved_at": "2026-11-30T01:02:13.803Z",
   "periods": [
     "2007-01",
     "2007-02",
@@ -248,7 +248,8 @@
     "2026-05",
     "2026-06",
     "2026-07",
-    "2026-08"
+    "2026-08",
+    "2026-09"
   ],
   "periods_raw": [
     "January 2007",
@@ -486,7 +487,8 @@
     "May 2026",
     "June 2026",
     "July 2026",
-    "August 2026"
+    "August 2026",
+    "September 2026"
   ],
   "revised_periods": [],
   "unparsed_labels": [
@@ -1441,6 +1443,10 @@
         {
           "period": "2026-08",
           "value": 2742.9136396600006
+        },
+        {
+          "period": "2026-09",
+          "value": 2491.6754462399995
         }
       ]
     },
@@ -2390,6 +2396,10 @@
         {
           "period": "2026-08",
           "value": 3082.2998394400006
+        },
+        {
+          "period": "2026-09",
+          "value": 2827.4936733099994
         }
       ]
     },
@@ -3339,6 +3349,10 @@
         {
           "period": "2026-08",
           "value": 3097.8395966700004
+        },
+        {
+          "period": "2026-09",
+          "value": 2838.3084092199992
         }
       ]
     },
@@ -4288,6 +4302,10 @@
         {
           "period": "2026-08",
           "value": 1237.5814474299996
+        },
+        {
+          "period": "2026-09",
+          "value": 1319.9704121400002
         }
       ]
     },
@@ -5237,6 +5255,10 @@
         {
           "period": "2026-08",
           "value": 298.89793026999996
+        },
+        {
+          "period": "2026-09",
+          "value": 558.2799127100001
         }
       ]
     },
@@ -6186,6 +6208,10 @@
         {
           "period": "2026-08",
           "value": 298.02213445
+        },
+        {
+          "period": "2026-09",
+          "value": 557.12915212
         }
       ]
     },
@@ -7134,6 +7160,10 @@
         },
         {
           "period": "2026-08",
+          "value": 0
+        },
+        {
+          "period": "2026-09",
           "value": 0
         }
       ]
@@ -8084,6 +8114,10 @@
         {
           "period": "2026-08",
           "value": 1365.4735599899996
+        },
+        {
+          "period": "2026-09",
+          "value": 1188.4805422600002
         }
       ]
     },
@@ -9033,6 +9067,10 @@
         {
           "period": "2026-08",
           "value": 1369.10448118
+        },
+        {
+          "period": "2026-09",
+          "value": 1360.0596226700002
         }
       ]
     },
@@ -9982,6 +10020,10 @@
         {
           "period": "2026-08",
           "value": 4110.68293589
+        },
+        {
+          "period": "2026-09",
+          "value": 3938.39555532
         }
       ]
     },
@@ -10931,6 +10973,10 @@
         {
           "period": "2026-08",
           "value": 1161.10058118
+        },
+        {
+          "period": "2026-09",
+          "value": 1157.25683918
         }
       ]
     },
@@ -11880,6 +11926,10 @@
         {
           "period": "2026-08",
           "value": 2949.5823547100003
+        },
+        {
+          "period": "2026-09",
+          "value": 2781.13871614
         }
       ]
     }
