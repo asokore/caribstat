@@ -1,7 +1,7 @@
 {
   "source": "Central Bank of Barbados",
   "source_id": "cbb",
-  "source_url": "https://www.centralbank.org.bb/news/commercial-banks-provisional-deposit-liabilities/commercial-banks-provisional-deposit-liabilities-september-2026",
+  "source_url": "https://www.centralbank.org.bb/news/statistics-1/commercial-banks-provisional-deposit-liabilities-september-2026",
   "attachment_url": "https://cdn.centralbank.org.bb/documents/2026-11-28-00-38-15-CommercialBanksPROVISIONALDepositLiabilities2012September2026.xlsx",
   "category": "commercial-banks-provisional-deposit-liabilities",
   "publication_title": "Commercial Banks' Provisional Deposit Liabilities - September 2026",
@@ -11,7 +11,7 @@
     "name": "Barbados"
   },
   "published_at": "2026-11-28",
-  "retrieved_at": "2026-11-29T11:53:52.188Z",
+  "retrieved_at": "2026-12-06T11:50:11.757Z",
   "periods": [
     "2012-01",
     "2012-02",

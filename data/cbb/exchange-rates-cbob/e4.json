@@ -1,17 +1,17 @@
 {
   "source": "Central Bank of Barbados",
   "source_id": "cbb",
-  "source_url": "https://www.centralbank.org.bb/news/exchange-rates-cbob/exchange-rates-october-2026-e3-e4",
-  "attachment_url": "https://cdn.centralbank.org.bb/documents/2026-11-03-11-14-17-E3E4ExchangeRatesOctober2026.xlsx",
+  "source_url": "https://www.centralbank.org.bb/news/exchange-rates-cbob/exchange-rates-november-2026-e3-e4",
+  "attachment_url": "https://cdn.centralbank.org.bb/documents/2026-12-07-08-51-29-E3E4ExchangeRatesNovember2026.xlsx",
   "category": "exchange-rates-cbob",
-  "publication_title": "Exchange Rates October 2026 (E3, E4)",
+  "publication_title": "Exchange Rates November 2026 (E3, E4)",
   "sheet": "E4",
   "country": {
     "iso3": "BRB",
     "name": "Barbados"
   },
-  "published_at": "2026-11-03",
-  "retrieved_at": "2026-11-03T15:22:48.953Z",
+  "published_at": "2026-12-07",
+  "retrieved_at": "2026-12-09T11:41:25.312Z",
   "periods": [
     "1987-01",
     "1987-02",
@@ -490,7 +490,8 @@
     "2026-07",
     "2026-08",
     "2026-09",
-    "2026-10"
+    "2026-10",
+    "2026-11"
   ],
   "periods_raw": [
     31778,
@@ -970,7 +971,8 @@
     "July 2026",
     "August 2026",
     "September 2026",
-    "October 2026"
+    "October 2026",
+    "November 2026"
   ],
   "revised_periods": [],
   "unparsed_labels": [],
@@ -2889,6 +2891,10 @@
         {
           "period": "2026-10",
           "value": 2.6573272727272723
+        },
+        {
+          "period": "2026-11",
+          "value": 2.64965238095238
         }
       ]
     },
@@ -4805,6 +4811,10 @@
         },
         {
           "period": "2026-10",
+          "value": 2
+        },
+        {
+          "period": "2026-11",
           "value": 2
         }
       ]
@@ -6723,6 +6733,10 @@
         {
           "period": "2026-10",
           "value": 1.4134363636363634
+        },
+        {
+          "period": "2026-11",
+          "value": 1.4092590476190476
         }
       ]
     },
@@ -8640,6 +8654,10 @@
         {
           "period": "2026-10",
           "value": 0.01259909090909091
+        },
+        {
+          "period": "2026-11",
+          "value": 0.01262190476190476
         }
       ]
     },
@@ -10557,6 +10575,10 @@
         {
           "period": "2026-10",
           "value": 0.29735772727272725
+        },
+        {
+          "period": "2026-11",
+          "value": 0.2982647619047618
         }
       ]
     },
@@ -12474,6 +12496,10 @@
         {
           "period": "2026-10",
           "value": 0.009574545454545454
+        },
+        {
+          "period": "2026-11",
+          "value": 0.009575238095238097
         }
       ]
     },
@@ -14390,6 +14416,10 @@
         },
         {
           "period": "2026-10",
+          "value": 0.7407
+        },
+        {
+          "period": "2026-11",
           "value": 0.7407
         }
       ]
@@ -16308,6 +16338,10 @@
         {
           "period": "2026-10",
           "value": 2.708073636363636
+        },
+        {
+          "period": "2026-11",
+          "value": 2.6962380952380953
         }
       ]
     },
@@ -18225,6 +18259,10 @@
         {
           "period": "2026-10",
           "value": 2.241690909090909
+        },
+        {
+          "period": "2026-11",
+          "value": 2.2133238095238097
         }
       ]
     },
@@ -20142,6 +20180,10 @@
         {
           "period": "2026-10",
           "value": 0.012664545454545456
+        },
+        {
+          "period": "2026-11",
+          "value": 0.012583809523809523
         }
       ]
     }
