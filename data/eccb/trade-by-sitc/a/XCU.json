@@ -9,7 +9,7 @@
     "name": "ECCU"
   },
   "frequency": "a",
-  "retrieved_at": "2026-11-06T16:12:01.004Z",
+  "retrieved_at": "2026-12-24T14:33:07.923Z",
   "periods": [
     "2015",
     "2016",
@@ -22,7 +22,8 @@
     "2023",
     "2024",
     "2025",
-    "2026"
+    "2026",
+    "2027"
   ],
   "periods_raw": [
     "2015",
@@ -36,10 +37,12 @@
     "2023",
     "2024",
     "2025",
-    "2026"
+    "2026",
+    "2027"
   ],
   "future_periods": [
-    "2026"
+    "2026",
+    "2027"
   ],
   "series": [
     {
@@ -92,6 +95,10 @@
         },
         {
           "period": "2026",
+          "value": null
+        },
+        {
+          "period": "2027",
           "value": null
         }
       ]
@@ -147,6 +154,10 @@
         {
           "period": "2026",
           "value": null
+        },
+        {
+          "period": "2027",
+          "value": null
         }
       ]
     },
@@ -200,6 +211,10 @@
         },
         {
           "period": "2026",
+          "value": null
+        },
+        {
+          "period": "2027",
           "value": null
         }
       ]
@@ -255,6 +270,10 @@
         {
           "period": "2026",
           "value": null
+        },
+        {
+          "period": "2027",
+          "value": null
         }
       ]
     },
@@ -309,6 +328,10 @@
         {
           "period": "2026",
           "value": null
+        },
+        {
+          "period": "2027",
+          "value": null
         }
       ]
     },
@@ -361,6 +384,10 @@
         },
         {
           "period": "2026",
+          "value": null
+        },
+        {
+          "period": "2027",
           "value": null
         }
       ]
@@ -416,6 +443,10 @@
         {
           "period": "2026",
           "value": null
+        },
+        {
+          "period": "2027",
+          "value": null
         }
       ]
     },
@@ -469,6 +500,10 @@
         },
         {
           "period": "2026",
+          "value": null
+        },
+        {
+          "period": "2027",
           "value": null
         }
       ]
@@ -524,6 +559,10 @@
         {
           "period": "2026",
           "value": null
+        },
+        {
+          "period": "2027",
+          "value": null
         }
       ]
     },
@@ -577,6 +616,10 @@
         },
         {
           "period": "2026",
+          "value": null
+        },
+        {
+          "period": "2027",
           "value": null
         }
       ]
@@ -632,6 +675,10 @@
         {
           "period": "2026",
           "value": null
+        },
+        {
+          "period": "2027",
+          "value": null
         }
       ]
     },
@@ -685,6 +732,10 @@
         },
         {
           "period": "2026",
+          "value": null
+        },
+        {
+          "period": "2027",
           "value": null
         }
       ]
@@ -740,6 +791,10 @@
         {
           "period": "2026",
           "value": null
+        },
+        {
+          "period": "2027",
+          "value": null
         }
       ]
     },
@@ -793,6 +848,10 @@
         },
         {
           "period": "2026",
+          "value": null
+        },
+        {
+          "period": "2027",
           "value": null
         }
       ]
@@ -848,6 +907,10 @@
         {
           "period": "2026",
           "value": null
+        },
+        {
+          "period": "2027",
+          "value": null
         }
       ]
     },
@@ -902,6 +965,10 @@
         {
           "period": "2026",
           "value": null
+        },
+        {
+          "period": "2027",
+          "value": null
         }
       ]
     },
@@ -954,6 +1021,10 @@
         },
         {
           "period": "2026",
+          "value": null
+        },
+        {
+          "period": "2027",
           "value": null
         }
       ]
@@ -1009,6 +1080,10 @@
         {
           "period": "2026",
           "value": null
+        },
+        {
+          "period": "2027",
+          "value": null
         }
       ]
     },
@@ -1062,6 +1137,10 @@
         },
         {
           "period": "2026",
+          "value": null
+        },
+        {
+          "period": "2027",
           "value": null
         }
       ]
@@ -1117,6 +1196,10 @@
         {
           "period": "2026",
           "value": null
+        },
+        {
+          "period": "2027",
+          "value": null
         }
       ]
     },
@@ -1170,6 +1253,10 @@
         },
         {
           "period": "2026",
+          "value": null
+        },
+        {
+          "period": "2027",
           "value": null
         }
       ]
@@ -1225,6 +1312,10 @@
         {
           "period": "2026",
           "value": null
+        },
+        {
+          "period": "2027",
+          "value": null
         }
       ]
     },
@@ -1278,6 +1369,10 @@
         },
         {
           "period": "2026",
+          "value": null
+        },
+        {
+          "period": "2027",
           "value": null
         }
       ]
@@ -1333,6 +1428,10 @@
         {
           "period": "2026",
           "value": null
+        },
+        {
+          "period": "2027",
+          "value": null
         }
       ]
     },
@@ -1386,6 +1485,10 @@
         },
         {
           "period": "2026",
+          "value": null
+        },
+        {
+          "period": "2027",
           "value": null
         }
       ]
@@ -1441,6 +1544,10 @@
         {
           "period": "2026",
           "value": null
+        },
+        {
+          "period": "2027",
+          "value": null
         }
       ]
     },
@@ -1494,6 +1601,10 @@
         },
         {
           "period": "2026",
+          "value": null
+        },
+        {
+          "period": "2027",
           "value": null
         }
       ]
@@ -1548,6 +1659,10 @@
         {
           "period": "2026",
           "value": null
+        },
+        {
+          "period": "2027",
+          "value": null
         }
       ]
     },
@@ -1601,6 +1716,10 @@
         },
         {
           "period": "2026",
+          "value": null
+        },
+        {
+          "period": "2027",
           "value": null
         }
       ]
@@ -1656,6 +1775,10 @@
         {
           "period": "2026",
           "value": null
+        },
+        {
+          "period": "2027",
+          "value": null
         }
       ]
     },
@@ -1709,6 +1832,10 @@
         },
         {
           "period": "2026",
+          "value": null
+        },
+        {
+          "period": "2027",
           "value": null
         }
       ]
@@ -1764,6 +1891,10 @@
         {
           "period": "2026",
           "value": null
+        },
+        {
+          "period": "2027",
+          "value": null
         }
       ]
     },
@@ -1817,6 +1948,10 @@
         },
         {
           "period": "2026",
+          "value": null
+        },
+        {
+          "period": "2027",
           "value": null
         }
       ]
@@ -1872,6 +2007,10 @@
         {
           "period": "2026",
           "value": null
+        },
+        {
+          "period": "2027",
+          "value": null
         }
       ]
     },
@@ -1925,6 +2064,10 @@
         },
         {
           "period": "2026",
+          "value": null
+        },
+        {
+          "period": "2027",
           "value": null
         }
       ]
@@ -1980,6 +2123,10 @@
         {
           "period": "2026",
           "value": null
+        },
+        {
+          "period": "2027",
+          "value": null
         }
       ]
     },
@@ -2034,6 +2181,10 @@
         {
           "period": "2026",
           "value": null
+        },
+        {
+          "period": "2027",
+          "value": null
         }
       ]
     },
@@ -2087,6 +2238,10 @@
         },
         {
           "period": "2026",
+          "value": null
+        },
+        {
+          "period": "2027",
           "value": null
         }
       ]
@@ -2141,6 +2296,10 @@
         {
           "period": "2026",
           "value": null
+        },
+        {
+          "period": "2027",
+          "value": null
         }
       ]
     },
@@ -2194,6 +2353,10 @@
         },
         {
           "period": "2026",
+          "value": null
+        },
+        {
+          "period": "2027",
           "value": null
         }
       ]
@@ -2249,6 +2412,10 @@
         {
           "period": "2026",
           "value": null
+        },
+        {
+          "period": "2027",
+          "value": null
         }
       ]
     },
@@ -2302,6 +2469,10 @@
         },
         {
           "period": "2026",
+          "value": null
+        },
+        {
+          "period": "2027",
           "value": null
         }
       ]
@@ -2357,6 +2528,10 @@
         {
           "period": "2026",
           "value": null
+        },
+        {
+          "period": "2027",
+          "value": null
         }
       ]
     },
@@ -2410,6 +2585,10 @@
         },
         {
           "period": "2026",
+          "value": null
+        },
+        {
+          "period": "2027",
           "value": null
         }
       ]
@@ -2465,6 +2644,10 @@
         {
           "period": "2026",
           "value": null
+        },
+        {
+          "period": "2027",
+          "value": null
         }
       ]
     },
@@ -2518,6 +2701,10 @@
         },
         {
           "period": "2026",
+          "value": null
+        },
+        {
+          "period": "2027",
           "value": null
         }
       ]
@@ -2573,6 +2760,10 @@
         {
           "period": "2026",
           "value": null
+        },
+        {
+          "period": "2027",
+          "value": null
         }
       ]
     },
@@ -2627,6 +2818,10 @@
         {
           "period": "2026",
           "value": null
+        },
+        {
+          "period": "2027",
+          "value": null
         }
       ]
     },
@@ -2680,6 +2875,10 @@
         },
         {
           "period": "2026",
+          "value": null
+        },
+        {
+          "period": "2027",
           "value": null
         }
       ]

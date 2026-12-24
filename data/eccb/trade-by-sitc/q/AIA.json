@@ -9,7 +9,7 @@
     "name": "Anguilla"
   },
   "frequency": "q",
-  "retrieved_at": "2026-11-03T13:42:49.373Z",
+  "retrieved_at": "2026-12-24T14:37:20.913Z",
   "periods": [
     "2020-Q1",
     "2020-Q2",
@@ -38,7 +38,11 @@
     "2026-Q1",
     "2026-Q2",
     "2026-Q3",
-    "2026-Q4"
+    "2026-Q4",
+    "2027-Q1",
+    "2027-Q2",
+    "2027-Q3",
+    "2027-Q4"
   ],
   "periods_raw": [
     "Mar 2020",
@@ -68,7 +72,11 @@
     "Mar 2026",
     "Jun 2026",
     "Sep 2026",
-    "Dec 2026"
+    "Dec 2026",
+    "Mar 2027",
+    "Jun 2027",
+    "Sep 2027",
+    "Dec 2027"
   ],
   "series": [
     {
@@ -185,6 +193,22 @@
         },
         {
           "period": "2026-Q4",
+          "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
           "value": null
         }
       ]
@@ -304,6 +328,22 @@
         {
           "period": "2026-Q4",
           "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
+          "value": null
         }
       ]
     },
@@ -421,6 +461,22 @@
         },
         {
           "period": "2026-Q4",
+          "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
           "value": null
         }
       ]
@@ -540,6 +596,22 @@
         {
           "period": "2026-Q4",
           "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
+          "value": null
         }
       ]
     },
@@ -658,6 +730,22 @@
         {
           "period": "2026-Q4",
           "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
+          "value": null
         }
       ]
     },
@@ -774,6 +862,22 @@
         },
         {
           "period": "2026-Q4",
+          "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
           "value": null
         }
       ]
@@ -893,6 +997,22 @@
         {
           "period": "2026-Q4",
           "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
+          "value": null
         }
       ]
     },
@@ -1010,6 +1130,22 @@
         },
         {
           "period": "2026-Q4",
+          "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
           "value": null
         }
       ]
@@ -1129,6 +1265,22 @@
         {
           "period": "2026-Q4",
           "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
+          "value": null
         }
       ]
     },
@@ -1246,6 +1398,22 @@
         },
         {
           "period": "2026-Q4",
+          "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
           "value": null
         }
       ]
@@ -1365,6 +1533,22 @@
         {
           "period": "2026-Q4",
           "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
+          "value": null
         }
       ]
     },
@@ -1482,6 +1666,22 @@
         },
         {
           "period": "2026-Q4",
+          "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
           "value": null
         }
       ]
@@ -1601,6 +1801,22 @@
         {
           "period": "2026-Q4",
           "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
+          "value": null
         }
       ]
     },
@@ -1718,6 +1934,22 @@
         },
         {
           "period": "2026-Q4",
+          "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
           "value": null
         }
       ]
@@ -1837,6 +2069,22 @@
         {
           "period": "2026-Q4",
           "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
+          "value": null
         }
       ]
     },
@@ -1955,6 +2203,22 @@
         {
           "period": "2026-Q4",
           "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
+          "value": null
         }
       ]
     },
@@ -2071,6 +2335,22 @@
         },
         {
           "period": "2026-Q4",
+          "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
           "value": null
         }
       ]
@@ -2190,6 +2470,22 @@
         {
           "period": "2026-Q4",
           "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
+          "value": null
         }
       ]
     },
@@ -2307,6 +2603,22 @@
         },
         {
           "period": "2026-Q4",
+          "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
           "value": null
         }
       ]
@@ -2426,6 +2738,22 @@
         {
           "period": "2026-Q4",
           "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
+          "value": null
         }
       ]
     },
@@ -2543,6 +2871,22 @@
         },
         {
           "period": "2026-Q4",
+          "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
           "value": null
         }
       ]
@@ -2662,6 +3006,22 @@
         {
           "period": "2026-Q4",
           "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
+          "value": null
         }
       ]
     },
@@ -2779,6 +3139,22 @@
         },
         {
           "period": "2026-Q4",
+          "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
           "value": null
         }
       ]
@@ -2898,6 +3274,22 @@
         {
           "period": "2026-Q4",
           "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
+          "value": null
         }
       ]
     },
@@ -3015,6 +3407,22 @@
         },
         {
           "period": "2026-Q4",
+          "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
           "value": null
         }
       ]
@@ -3134,6 +3542,22 @@
         {
           "period": "2026-Q4",
           "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
+          "value": null
         }
       ]
     },
@@ -3251,6 +3675,22 @@
         },
         {
           "period": "2026-Q4",
+          "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
           "value": null
         }
       ]
@@ -3369,6 +3809,22 @@
         {
           "period": "2026-Q4",
           "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
+          "value": null
         }
       ]
     },
@@ -3486,6 +3942,22 @@
         },
         {
           "period": "2026-Q4",
+          "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
           "value": null
         }
       ]
@@ -3605,6 +4077,22 @@
         {
           "period": "2026-Q4",
           "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
+          "value": null
         }
       ]
     },
@@ -3722,6 +4210,22 @@
         },
         {
           "period": "2026-Q4",
+          "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
           "value": null
         }
       ]
@@ -3841,6 +4345,22 @@
         {
           "period": "2026-Q4",
           "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
+          "value": null
         }
       ]
     },
@@ -3958,6 +4478,22 @@
         },
         {
           "period": "2026-Q4",
+          "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
           "value": null
         }
       ]
@@ -4077,6 +4613,22 @@
         {
           "period": "2026-Q4",
           "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
+          "value": null
         }
       ]
     },
@@ -4194,6 +4746,22 @@
         },
         {
           "period": "2026-Q4",
+          "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
           "value": null
         }
       ]
@@ -4313,6 +4881,22 @@
         {
           "period": "2026-Q4",
           "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
+          "value": null
         }
       ]
     },
@@ -4431,6 +5015,22 @@
         {
           "period": "2026-Q4",
           "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
+          "value": null
         }
       ]
     },
@@ -4548,6 +5148,22 @@
         },
         {
           "period": "2026-Q4",
+          "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
           "value": null
         }
       ]
@@ -4666,6 +5282,22 @@
         {
           "period": "2026-Q4",
           "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
+          "value": null
         }
       ]
     },
@@ -4783,6 +5415,22 @@
         },
         {
           "period": "2026-Q4",
+          "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
           "value": null
         }
       ]
@@ -4902,6 +5550,22 @@
         {
           "period": "2026-Q4",
           "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
+          "value": null
         }
       ]
     },
@@ -5019,6 +5683,22 @@
         },
         {
           "period": "2026-Q4",
+          "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
           "value": null
         }
       ]
@@ -5138,6 +5818,22 @@
         {
           "period": "2026-Q4",
           "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
+          "value": null
         }
       ]
     },
@@ -5255,6 +5951,22 @@
         },
         {
           "period": "2026-Q4",
+          "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
           "value": null
         }
       ]
@@ -5374,6 +6086,22 @@
         {
           "period": "2026-Q4",
           "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
+          "value": null
         }
       ]
     },
@@ -5491,6 +6219,22 @@
         },
         {
           "period": "2026-Q4",
+          "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
           "value": null
         }
       ]
@@ -5610,6 +6354,22 @@
         {
           "period": "2026-Q4",
           "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
+          "value": null
         }
       ]
     },
@@ -5728,6 +6488,22 @@
         {
           "period": "2026-Q4",
           "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
+          "value": null
         }
       ]
     },
@@ -5845,6 +6621,22 @@
         },
         {
           "period": "2026-Q4",
+          "value": null
+        },
+        {
+          "period": "2027-Q1",
+          "value": null
+        },
+        {
+          "period": "2027-Q2",
+          "value": null
+        },
+        {
+          "period": "2027-Q3",
+          "value": null
+        },
+        {
+          "period": "2027-Q4",
           "value": null
         }
       ]

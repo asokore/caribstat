@@ -9,7 +9,7 @@
     "name": "Saint Lucia"
   },
   "frequency": "m",
-  "retrieved_at": "2026-11-03T13:44:14.536Z",
+  "retrieved_at": "2026-12-24T14:41:02.081Z",
   "periods": [
     "2023-01",
     "2023-02",
@@ -58,7 +58,19 @@
     "2026-09",
     "2026-10",
     "2026-11",
-    "2026-12"
+    "2026-12",
+    "2027-01",
+    "2027-02",
+    "2027-03",
+    "2027-04",
+    "2027-05",
+    "2027-06",
+    "2027-07",
+    "2027-08",
+    "2027-09",
+    "2027-10",
+    "2027-11",
+    "2027-12"
   ],
   "periods_raw": [
     "Jan 2023",
@@ -108,7 +120,19 @@
     "Sep 2026",
     "Oct 2026",
     "Nov 2026",
-    "Dec 2026"
+    "Dec 2026",
+    "Jan 2027",
+    "Feb 2027",
+    "Mar 2027",
+    "Apr 2027",
+    "May 2027",
+    "Jun 2027",
+    "Jul 2027",
+    "Aug 2027",
+    "Sep 2027",
+    "Oct 2027",
+    "Nov 2027",
+    "Dec 2027"
   ],
   "series": [
     {
@@ -305,6 +329,54 @@
         },
         {
           "period": "2026-12",
+          "value": null
+        },
+        {
+          "period": "2027-01",
+          "value": null
+        },
+        {
+          "period": "2027-02",
+          "value": null
+        },
+        {
+          "period": "2027-03",
+          "value": null
+        },
+        {
+          "period": "2027-04",
+          "value": null
+        },
+        {
+          "period": "2027-05",
+          "value": null
+        },
+        {
+          "period": "2027-06",
+          "value": null
+        },
+        {
+          "period": "2027-07",
+          "value": null
+        },
+        {
+          "period": "2027-08",
+          "value": null
+        },
+        {
+          "period": "2027-09",
+          "value": null
+        },
+        {
+          "period": "2027-10",
+          "value": null
+        },
+        {
+          "period": "2027-11",
+          "value": null
+        },
+        {
+          "period": "2027-12",
           "value": null
         }
       ]
@@ -503,6 +575,54 @@
         },
         {
           "period": "2026-12",
+          "value": null
+        },
+        {
+          "period": "2027-01",
+          "value": null
+        },
+        {
+          "period": "2027-02",
+          "value": null
+        },
+        {
+          "period": "2027-03",
+          "value": null
+        },
+        {
+          "period": "2027-04",
+          "value": null
+        },
+        {
+          "period": "2027-05",
+          "value": null
+        },
+        {
+          "period": "2027-06",
+          "value": null
+        },
+        {
+          "period": "2027-07",
+          "value": null
+        },
+        {
+          "period": "2027-08",
+          "value": null
+        },
+        {
+          "period": "2027-09",
+          "value": null
+        },
+        {
+          "period": "2027-10",
+          "value": null
+        },
+        {
+          "period": "2027-11",
+          "value": null
+        },
+        {
+          "period": "2027-12",
           "value": null
         }
       ]
