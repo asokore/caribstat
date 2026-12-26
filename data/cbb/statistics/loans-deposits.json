@@ -1,17 +1,17 @@
 {
   "source": "Central Bank of Barbados",
   "source_id": "cbb",
-  "source_url": "https://www.centralbank.org.bb/news/selected-indicators-of-depository-corporations/selected-indicators-of-depository-corporations-september-2026",
-  "attachment_url": "https://cdn.centralbank.org.bb/documents/2026-11-29-16-58-47-C2C4DCSystemSeptember2026.xlsx",
+  "source_url": "https://www.centralbank.org.bb/news/selected-indicators-of-depository-corporations/selected-indicators-of-depository-corporations-october-2026",
+  "attachment_url": "https://cdn.centralbank.org.bb/documents/2026-12-24-11-16-41-C2C4DCSystemOctober2026.xlsx",
   "category": "statistics",
-  "publication_title": "Selected Indicators of Depository Corporations September 2026",
+  "publication_title": "Selected Indicators of Depository Corporations October 2026",
   "sheet": "Loans&Deposits",
   "country": {
     "iso3": "BRB",
     "name": "Barbados"
   },
-  "published_at": "2026-11-29",
-  "retrieved_at": "2026-11-30T01:02:13.803Z",
+  "published_at": "2026-12-24",
+  "retrieved_at": "2026-12-26T12:59:17.982Z",
   "periods": [
     "2012-01",
     "2012-02",
@@ -189,7 +189,8 @@
     "2026-06",
     "2026-07",
     "2026-08",
-    "2026-09"
+    "2026-09",
+    "2026-10"
   ],
   "periods_raw": [
     "January 2012",
@@ -368,7 +369,8 @@
     "June 2026",
     "July 2026",
     "August 2026",
-    "September 2026"
+    "September 2026",
+    "October 2026"
   ],
   "revised_periods": [],
   "unparsed_labels": [
@@ -1085,6 +1087,10 @@
         {
           "period": "2026-09",
           "value": 16552.64036364564
+        },
+        {
+          "period": "2026-10",
+          "value": 16511.448429461758
         }
       ]
     },
@@ -1798,6 +1804,10 @@
         {
           "period": "2026-09",
           "value": 15059.392496617978
+        },
+        {
+          "period": "2026-10",
+          "value": 14998.536692299856
         }
       ]
     },
@@ -2511,6 +2521,10 @@
         {
           "period": "2026-09",
           "value": 1493.2478670276632
+        },
+        {
+          "period": "2026-10",
+          "value": 1512.9117371619013
         }
       ]
     },
@@ -3223,7 +3237,11 @@
         },
         {
           "period": "2026-09",
-          "value": 11286.782444445245
+          "value": 11286.782444445244
+        },
+        {
+          "period": "2026-10",
+          "value": 11296.374436878572
         }
       ]
     },
@@ -3936,7 +3954,11 @@
         },
         {
           "period": "2026-09",
-          "value": 10973.147082483365
+          "value": 10973.147082483363
+        },
+        {
+          "period": "2026-10",
+          "value": 10976.663580118984
         }
       ]
     },
@@ -4650,6 +4672,10 @@
         {
           "period": "2026-09",
           "value": 313.63536196188034
+        },
+        {
+          "period": "2026-10",
+          "value": 319.71085675958784
         }
       ]
     },
@@ -5362,7 +5388,11 @@
         },
         {
           "period": "2026-09",
-          "value": 68.18720274521438
+          "value": 68.18720274521436
+        },
+        {
+          "period": "2026-10",
+          "value": 68.41540574188627
         }
       ]
     },
@@ -6075,7 +6105,11 @@
         },
         {
           "period": "2026-09",
-          "value": 72.86580175759217
+          "value": 72.86580175759215
+        },
+        {
+          "period": "2026-10",
+          "value": 73.18489666898189
         }
       ]
     },
@@ -6789,6 +6823,10 @@
         {
           "period": "2026-09",
           "value": 21.00357006276374
+        },
+        {
+          "period": "2026-10",
+          "value": 21.13215522799362
         }
       ]
     }
